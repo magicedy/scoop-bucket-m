@@ -1,5 +1,5 @@
 {
-    "version": "2026.11.23",
+    "version": "2026.12.06",
     "description": "A youtube-dl fork with additional features and fixes.",
     "homepage": "https://github.com/yt-dlp/yt-dlp",
     "license": "Unlicense",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.11.23/yt-dlp.exe",
-            "hash": "sha512:97193c28aff89c28d5d8318959c84e475fa56506c7e536aaf057c45c55d205c211728604cff1b5c52c5ec28db26912e6622ca712047af16e9a6529454dfc8ea9"
+            "url": "https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp.exe",
+            "hash": "sha512:0a7d64f2b3105edb6c201946ab051b6af31ad98c53e50abf1c473b4e96888077a80e64dbbb2319d71dc5f43930a529c0b8c952c3bec90542dc6abb04faa13001"
         }
     },
     "bin": "yt-dlp.exe",
