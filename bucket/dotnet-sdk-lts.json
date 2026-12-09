@@ -1,5 +1,5 @@
 {
-    "version": "10.0.404",
+    "version": "10.0.405",
     "description": ".NET is a free, cross-platform, open source developer platform for building many different types of applications.",
     "homepage": "https://www.microsoft.com/net/",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dotnetcli.azureedge.net/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-x64.zip",
-            "hash": "sha512:330ddd2665b43cd2e428216a0d8ea1ac7bb19b5434fdc530e62010dc3b52823a620bf95489d628e1ed6f5122401793ee4887cca4a019122361a1231497f632ee"
+            "url": "https://dotnetcli.azureedge.net/dotnet/Sdk/10.0.405/dotnet-sdk-10.0.405-win-x64.zip",
+            "hash": "sha512:0f6f74b00a3a610520f722ae54ef00fdd5039df797eae23f42ed705a0d7d156759ca4aedbf888f5039d60d75e9a547e330e03e3f73a567a06c519fb09237c282"
         }
     },
     "env_add_path": ".",
