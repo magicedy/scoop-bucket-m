@@ -1,5 +1,5 @@
 {
-    "version": "7.7.0",
+    "version": "7.7.1",
     "description": "Cross-platform automation and configuration tool/framework, known as Powershell Core, that works well with existing tools and is optimized for dealing with structured data.",
     "homepage": "https://github.com/PowerShell/PowerShell",
     "license": "MIT",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://mirror.nju.edu.cn/github-release/PowerShell/PowerShell/v7.7.0%20Release%20of%20PowerShell/PowerShell-7.7.0-win-x64.zip",
-            "hash": "7c74e03b20a75b59715847439d046a6214b1863ee79b187872980f139bb4a05f"
+            "url": "https://mirror.nju.edu.cn/github-release/PowerShell/PowerShell/v7.7.1%20Release%20of%20PowerShell/PowerShell-7.7.1-win-x64.zip",
+            "hash": "8f4c3878c8da9a5a599c23294fd585ab3c4269a4ec140cf18b7904cdca132a48"
         }
     },
     "pre_install": [
